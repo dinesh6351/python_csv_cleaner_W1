@@ -1,0 +1,24 @@
+[
+    {
+        "line": 2,
+        "errors": [
+            "name: Missing required value"
+        ],
+        "record": {
+            "customer_id": "101",
+            "name": "",
+            "email": "empty-name@example.com"
+        }
+    },
+    {
+        "line": 3,
+        "errors": [
+            "email: Invalid email"
+        ],
+        "record": {
+            "customer_id": "102",
+            "name": "Nila",
+            "email": "not-an-email"
+        }
+    }
+]

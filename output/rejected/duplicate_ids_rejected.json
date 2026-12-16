@@ -1,0 +1,24 @@
+[
+    {
+        "line": 2,
+        "errors": [
+            "email: Invalid email"
+        ],
+        "record": {
+            "customer_id": "301",
+            "name": "Rejected",
+            "email": "invalid-email"
+        }
+    },
+    {
+        "line": 4,
+        "errors": [
+            "customer_id: Duplicate identifier '301'"
+        ],
+        "record": {
+            "customer_id": "301",
+            "name": "Duplicate",
+            "email": "duplicate@example.com"
+        }
+    }
+]

@@ -1,0 +1,5 @@
+customer_id,name,email
+101,,empty-name@example.com
+102,Nila,not-an-email
+0,Prem,prem@example.com
+103,Tara,tara@example.com

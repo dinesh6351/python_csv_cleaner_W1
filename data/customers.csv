@@ -1,0 +1,7 @@
+customer_id,name,email
+001,Asha,asha@example.com
+002,,no-name@example.com
+003,"Dev, Kumar",dev@example.com
+004,Isha,invalid-email
+005, மீரா , meera@example.com
+003,Duplicate,duplicate@example.com

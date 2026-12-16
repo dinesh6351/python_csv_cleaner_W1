@@ -1,0 +1,35 @@
+[
+    {
+        "line": 3,
+        "errors": [
+            "name: Missing required value"
+        ],
+        "record": {
+            "customer_id": "002",
+            "name": "",
+            "email": "no-name@example.com"
+        }
+    },
+    {
+        "line": 5,
+        "errors": [
+            "email: Invalid email"
+        ],
+        "record": {
+            "customer_id": "004",
+            "name": "Isha",
+            "email": "invalid-email"
+        }
+    },
+    {
+        "line": 7,
+        "errors": [
+            "customer_id: Duplicate identifier '003'"
+        ],
+        "record": {
+            "customer_id": "003",
+            "name": "Duplicate",
+            "email": "duplicate@example.com"
+        }
+    }
+]

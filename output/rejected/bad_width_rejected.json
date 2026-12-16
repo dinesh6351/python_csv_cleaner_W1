@@ -1,0 +1,24 @@
+[
+    {
+        "line": 2,
+        "errors": [
+            "Expected 3 fields, found 4"
+        ],
+        "record": [
+            "Ravi",
+            "ravi@example.com",
+            "201",
+            "unexpected"
+        ]
+    },
+    {
+        "line": 3,
+        "errors": [
+            "Expected 3 fields, found 2"
+        ],
+        "record": [
+            "Lila",
+            "lila@example.com"
+        ]
+    }
+]

@@ -1,0 +1,12 @@
+[
+    {
+        "customer_id": "0",
+        "name": "Prem",
+        "email": "prem@example.com"
+    },
+    {
+        "customer_id": "103",
+        "name": "Tara",
+        "email": "tara@example.com"
+    }
+]

@@ -1,0 +1,5 @@
+customer_id,name,email
+301,Rejected,invalid-email
+301,Uma,uma@example.com
+301,Duplicate,duplicate@example.com
+0301,Vikram,vikram@example.com
